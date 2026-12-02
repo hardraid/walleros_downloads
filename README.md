@@ -1,6 +1,6 @@
 # Walleros
 
-![Walleros](banner.jpg)
+![Walleros 1.2.2 — Procedural Destructible Arena FPS](v1.2.2/banner.jpg)
 
 A procedural multiplayer arena shooter: generated cities, fully destructible
 buildings, cover that moves and breaks, and bots for offline play. Up to 20

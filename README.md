@@ -6,67 +6,51 @@ A procedural multiplayer arena shooter: generated cities, fully destructible
 buildings, cover that moves and breaks, and bots for offline play. Up to 20
 players, cross-platform.
 
-**Latest release: v1.2.1** (Windows x64 · macOS Universal)
+**Latest release: v1.2.2** (Windows x64 · macOS Universal)
 
-## Download v1.2.1
+## Download v1.2.2
 
 ### Client
 
 | Platform | Download | Size |
 |----------|----------|------|
-| Windows x64 | [Walleros_v1.2.1_windows_x64.zip](v1.2.1/Walleros_v1.2.1_windows_x64.zip) | 49 MB |
-| macOS Universal (Intel + Apple Silicon) | [Walleros_v1.2.1_macos_universal.zip](v1.2.1/Walleros_v1.2.1_macos_universal.zip) | 78 MB |
+| Windows x64 | [Walleros_v1.2.2_windows_x64.zip](v1.2.2/Walleros_v1.2.2_windows_x64.zip) | 49 MiB |
+| macOS Universal (Intel + Apple Silicon) | [Walleros_v1.2.2_macos_universal.zip](v1.2.2/Walleros_v1.2.2_macos_universal.zip) | 78 MiB |
 
-**Windows:** unzip anywhere and run `Walleros.exe`. To join games from the
-server directory in your browser, run `register_protocol_windows.bat` once (it
-lives next to the executable).
+**Windows:** extract the entire ZIP into a folder and double-click
+`Walleros.exe` to play. The `register_protocol_windows.bat` file is optional.
+Run it only if you want the browser directory's **Join in Walleros** button to
+open the game.
+
+To enable browser joining, double-click the `.bat` in the extracted client
+folder beside `Walleros.exe`. It registers `walleros://` for your Windows user
+and requires no administrator rights. Run it again if you move the game or
+extract a newer version to a different folder. Keep the other extracted files
+beside the executable.
 
 **macOS:** unzip, move `Walleros.app` to Applications and open it once. The build
 is ad-hoc signed, not notarized: the first launch needs right-click → **Open**
 (or System Settings → Privacy & Security → **Open Anyway**). The app registers
 the `walleros://` link the first time it runs.
 
-## What's new in v1.2.1
+## What's new in v1.2.2
 
-This release is about what a map does to a match: what breaks, where you come
-back in, and what the bot team decides together.
+- **Clearer HUD.** Keycaps show your assigned controls. Pickup prompts give
+  ammo its own line, and the kill feed separates the weapon and headshot labels.
+- **Walkable terraces and galleries.** Exterior stairs, landings, guards and
+  rooftop planters have destructible parts. Potted trees can fall when they
+  lose their support.
+- **First-person arms.** Revised hands, wrist movement and materials for skin,
+  gloves and sleeves.
 
-- **El Vigía breaks block by block.** The monument is carved into 72 blocks of
-  ~0.5 m³, each with its own health and support, so it is destroyed like a wall
-  cell instead of by smeared damage: with the 22 rifle the first `Face` block
-  falls at 9 hits, the `Bust` at 10 and the `Step0` at 20. Support cascades
-  locally, one mask replicates the state, and its pieces stay as playable ruins
-  instead of vanishing after 9–11 s.
-- **Spawns remember and Rush stays asymmetric.** `SpawnMemory` adds heat per
-  point and per team from early deaths and repeated use, with a repeat penalty
-  and a same-stage legal reserve around the MCOM. No attacker may spawn closer
-  than the farthest defender plus the staged margin; the hard enemy veto moved
-  from 8 to 12 m after an A/B where spawn kills fell to zero on the measured
-  seeds.
-- **The visible scarp is the map collision.** The tall invisible containment is
-  gone: `MapOutlinePlanner` builds the boundary from the resolved scarp strip
-  plus a 0.6 m crest lip, so a player stops at the rock they see and a shot that
-  clears the crest leaves into the landscape. `boundary_audit` measures 744/744
-  player capsules blocked, 0 above-crest hits and 0 plan↔collision mismatches.
-- **The silhouette is organic, not a rounded rectangle.** Power 3–7, a soft axis
-  bend, promontories alongside bays and a longitudinal rhythm in Rush; five
-  seeds per mode give pairwise IoU 0.687 (Deathmatch) and 0.731 (Rush), with
-  `map_report` passing 5/5 maps and 12/12 gates.
-- **Bots plan as a team.** Roles are explicit and the result of a fight is
-  attributed to the role that bot actually held, over a shared board of
-  contacts, needs and intents instead of one brain per bot.
-- **Footsteps are part of the match again.** The player's own step had lost
-  12 dB to a cut applied twice in October; it is back to the level it needs to
-  read over the ambience without covering a rifle or an explosion.
-
-Full notes: [CHANGELOG.md](https://github.com/hardraid/walleros/blob/develop/CHANGELOG.md)
+[Full release notes](https://github.com/hardraid/walleros/blob/v1.2.2/CHANGELOG.md)
 
 ## Dedicated server
 
 | Platform | Download | Size |
 |----------|----------|------|
-| Windows x64 | [Walleros_v1.2.1_windows_x64_server.zip](v1.2.1/Walleros_v1.2.1_windows_x64_server.zip) | 49 MB |
-| macOS Universal | [Walleros_v1.2.1_macos_universal_server.zip](v1.2.1/Walleros_v1.2.1_macos_universal_server.zip) | 78 MB |
+| Windows x64 | [Walleros_v1.2.2_windows_x64_server.zip](v1.2.2/Walleros_v1.2.2_windows_x64_server.zip) | 49 MiB |
+| macOS Universal | [Walleros_v1.2.2_macos_universal_server.zip](v1.2.2/Walleros_v1.2.2_macos_universal_server.zip) | 79 MiB |
 
 Run the server binary headless; it announces itself on the LAN so the in-game
 server browser finds it without an IP.
@@ -88,6 +72,7 @@ Links never carry a password; the client asks for it in game.
 
 | Version | Folder |
 |---------|--------|
+| v1.2.1 | [v1.2.1](v1.2.1) |
 | v1.2.0 | [v1.2.0](v1.2.0) |
 | v1.1.1 | [v1.1.1](v1.1.1) |
 | v1.1.0 | [v1.1.0](v1.1.0) |

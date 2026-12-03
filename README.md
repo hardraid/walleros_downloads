@@ -4,14 +4,14 @@ Multiplayer FPS arena with full cross-platform play. Up to 20 players.
 
 Procedurally generated maps, configurable weapon system with loadout customization, grenades, destructible environments, and AI bots for offline play.
 
-## v1.2.2
+## v1.2.3
 
 ### Client
 
 | Plataforma | Link |
 |-----------|------|
-| Windows x64 | [Walleros_v1.2.2_windows_x64.zip](v1.2.2/Walleros_v1.2.2_windows_x64.zip) |
-| macOS Universal | [Walleros_v1.2.2_macos_universal.zip](v1.2.2/Walleros_v1.2.2_macos_universal.zip) |
+| Windows x64 | [Walleros_v1.2.3_windows_x64.zip](v1.2.3/Walleros_v1.2.3_windows_x64.zip) |
+| macOS Universal | [Walleros_v1.2.3_macos_universal.zip](v1.2.3/Walleros_v1.2.3_macos_universal.zip) |
 
 ### Unirse desde el navegador
 
@@ -23,5 +23,5 @@ Descarga el cliente desde [este repositorio](https://github.com/hardraid/wallero
 
 | Plataforma | Link |
 |-----------|------|
-| Windows x64 | [Walleros_v1.2.2_windows_x64_server.zip](v1.2.2/Walleros_v1.2.2_windows_x64_server.zip) |
-| macOS Universal | [Walleros_v1.2.2_macos_universal_server.zip](v1.2.2/Walleros_v1.2.2_macos_universal_server.zip) |
+| Windows x64 | [Walleros_v1.2.3_windows_x64_server.zip](v1.2.3/Walleros_v1.2.3_windows_x64_server.zip) |
+| macOS Universal | [Walleros_v1.2.3_macos_universal_server.zip](v1.2.3/Walleros_v1.2.3_macos_universal_server.zip) |
